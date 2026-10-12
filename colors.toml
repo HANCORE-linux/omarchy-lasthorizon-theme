@@ -20,7 +20,7 @@ selection = "#433b3e"
 muted = "#797b80"
 
 hyprland_active_border = "rgba(05080aee) rgba(05080aee) rgba(05080aee) rgba(fff6ffee) rgba(fff6ffee) rgba(fff6ffee) rgba(fff6ffee) rgba(fff6ffee) 90deg"
-hyprland_inactive_border = "rgb(05080a)"
+hyprland_inactive_border = "rgb(161315)"
 
 dark_background = "#0c0b0c"
 darker_background = "#080708"
